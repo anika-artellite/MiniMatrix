@@ -1,0 +1,10 @@
+# Verilator build output
+obj_dir/
+# Waveforms
+*.vcd
+*.fst
+# Python
+__pycache__/
+*.pyc
+# macOS
+.DS_Store
